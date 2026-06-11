@@ -1,0 +1,2 @@
+org.springframework.test.context.ContextCustomizerFactory = \
+    com.c23.pcat.config.SqlTestContainersSpringContextCustomizerFactory
